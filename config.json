@@ -1,0 +1,41 @@
+{
+  "title": "SILLYTAVERN 메뉴판",
+  "subtitle": "사용자 정의 메뉴",
+  "groups": [
+    {
+      "title": "SILLYTAVERN",
+      "items": [
+        {
+          "id": 1,
+          "label": "예시 메뉴 1"
+        },
+        {
+          "id": 2,
+          "label": "예시 메뉴 2"
+        }
+      ]
+    },
+    {
+      "title": "서버 관리",
+      "items": [
+        {
+          "id": 3,
+          "label": "예시 메뉴 3"
+        },
+        {
+          "id": 4,
+          "label": "예시 메뉴 4"
+        }
+      ]
+    },
+    {
+      "title": "기타 기능",
+      "items": [
+        {
+          "id": 5,
+          "label": "예시 메뉴 5"
+        }
+      ]
+    }
+  ]
+}
